@@ -8,5 +8,5 @@ def predict(features):
     return int(model.predict([features])[0])
 
 if __name__ == "__main__":
-    # Sepal length, sepal width, petal length, petal width (cm)
+    # Iris setosa example: sepal length, sepal width, petal length, petal width (cm)
     print("Predicted class index:", predict([5.1, 3.5, 1.4, 0.2]))
